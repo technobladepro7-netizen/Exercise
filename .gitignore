@@ -1,0 +1,24 @@
+# Environment files. .env.example is safe to commit because it has placeholders only.
+.env
+.env.*
+!.env.example
+
+# Android local machine settings, build output, and signing keys
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.idea/
+android/captures/
+android/.cxx/
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+google-services.json
+
+# Editor and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

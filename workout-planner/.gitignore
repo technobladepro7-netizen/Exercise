@@ -1,0 +1,6 @@
+# This site has no API keys. These rules stop a future secret file from being committed.
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
