@@ -1,17 +1,23 @@
-# Training Week
+# 💪 Workout Planner
 
-A home workout planner for Monday through Saturday, with Sunday as the rest day.
+A simple home workout app designed to help you follow a weekly exercise routine, learn dumbbell exercises through visual guides, and track your workout progress.
 
-## Website
+## Features
+- Weekly workout schedule (Monday–Saturday).
+- Sunday dedicated to rest and recovery.
+- 24 exercises organized into 6 muscle groups.
+- Visual exercise guides with instructions.
+- Sets and reps for each exercise.
+- Daily workout completion tracking.
+- Clean, modern gym-inspired interface.
 
-Open `workout-planner/index.html` in a browser. No server and no API key are required.
+## How to Use
+1. Open the app or website.
+2. Select a day from the weekly schedule.
+3. View the exercises assigned for that day.
+4. Open an exercise to see its demonstration and instructions.
+5. Complete the exercises and mark them as done.
+6. Check your progress throughout the week.
+7. Take Sunday off for recovery.
 
-## Android app
-
-Open the `android` folder in Android Studio and run it, or install:
-
-`android/app/build/outputs/apk/debug/app-debug.apk`
-
-The debug APK is produced by a local build and is not stored in this repository.
-
-The home-screen widget shows today's training day and muscle group.
+**Goal:** Make home workouts simple, organized, and easy to follow.
